@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@100;200;300;400;500;600;700&family=Roboto:wght@100;300;400;500;700;900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Raleway', sans-serif;
+    background-image: radial-gradient(ellipse closest-side at 50% 50%, #3a3f45, #37383c 25%, #343233);
+}
+.container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.fa-right-to-bracket {
+    margin-right: 5px;
+}
+.main {
+  
+    height: 836px;
+    text-align: center;
+}
+.main-info {
+    padding: 100px 0;
+}
+.main-downloading {
+   position: relative;
+}
+.octopus {
+    position: absolute;
+    left: 0;
+    top: 100px;
+    animation: octopus 4s alternate ease-in-out infinite;
+
+}
+.hero-animtion {
+    position: absolute; 
+    top: 0;   
+    left: 220px;   
+    
+}
+.header-logo {
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    width: 150px;
+    height: 150px;
+}
+.logo-circle {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.logo-circle:nth-child(1) { 
+    animation: hero-logo-circle 4000s linear infinite;   
+    animation-duration: 80s;
+}
+.logo-circle:nth-child(2) { 
+    animation: hero-logo-circle 4000s linear infinite;   
+    animation-duration: 50s;
+}
+.logo-circle:nth-child(3) { 
+    animation: hero-logo-circle 4000s linear infinite;   
+    animation-duration: 30s;
+}
+.logo-circle:nth-child(4) { 
+    animation: hero-logo-circle 4000s linear infinite;   
+    animation-duration: 50s;
+}
+.logo-circle:nth-child(5) { 
+    animation: hero-logo-circle 4000s linear infinite;   
+    animation-duration: 70s;
+}
+.logo-circle:nth-child(6) { 
+    animation: hero-logo-circle 4000s linear infinite;   
+    animation-duration: 60s;
+}
+.logo-circle:nth-child(7) { 
+    animation: hero-logo-circle 4000s linear infinite;   
+    animation-duration: 50s;
+}
+.logo-circle:nth-child(8) { 
+    animation: hero-logo-circle 4000s linear infinite;   
+    animation-duration: 40s;
+}
+.logo-circle:nth-child(9) { 
+    animation: hero-logo-circle 4000s linear infinite;   
+    animation-duration: 40s;
+}
+.logo-circle-1:nth-child(10) { 
+    animation: hero-logo-circle 4000s linear infinite;   
+    animation-duration: 30s;
+}
+
+
+.info {
+    position: absolute;
+    right: 0;
+    top: 0;
+    border: 1px solid #ffda9633;
+    border-radius: 20px;
+    color: #efdab9;
+}
+.info div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 220px;
+    padding: 20px;
+    font-family: 'Mulish', sans-serif;
+}
+.info div:nth-child(2) {
+    border-top: 1px solid #ffda9633;
+    border-bottom: 1px solid #ffda9633;
+}
+.info div:last-child {
+    border-top: 1px solid #ffda9633;
+}
+.info div:last-child a{
+    background-color: #ffd152;
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 10px;
+    color: #000;
+    font-weight: 500;
+
+}
+.atom-text-wrapper {
+    opacity: 0.5;
+    font-size: 12px;
+}
+.atom {
+    text-transform: uppercase;
+    letter-spacing: 10px;    
+}
+@keyframes octopus {
+    
+    0% {
+        transform: translateY(0);        
+    }
+    100% {
+        transform: translateY(-70px);        
+    }
+}
+@keyframes hero-logo-circle {
+    
+      0% {
+        transform: rotate(0);
+    }
+    
+    100% {
+        transform: rotate(365deg);        
+    }
+}
+
+.terms-conditions {
+    margin-top: 300px;
+    color: #efdab9;
+    opacity: 0.5;
+}
+.platforms, .atom-beta {
+    color: #efdab9;
+    opacity: 0.5;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+.atom-beta {
+    margin-left: 50px;
+}
+.quote {
+    font-family: 'Helvetica Neue', sans-serif;
+    color: #efdab9;
+    opacity: 0.5;
+    margin-top: 120px;
+}
+.quote span {
+    color: #54a4a0;
+}
+
+.atom01 {
+    background-color: #584b4f;
+    width: 1349px;
+    height: 56px;      
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    gap: 15px;                     
+    margin-top: -706px;
+}
+.atom01 a {
+    color: #fff;
+    text-decoration: none;
+}
